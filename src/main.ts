@@ -30,7 +30,7 @@ async function main() {
   const vm = rt.newContext();
 
   // Create a dummy host function (necessary to reproduce the bug, but why?)
-  using dummy = vm.newFunction("dummy", () => {
+  using _dummy = vm.newFunction("dummy", () => {
     return vm.newNumber(42);
   });
 

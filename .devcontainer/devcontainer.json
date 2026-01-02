@@ -20,7 +20,8 @@
   "portsAttributes": {
     "5173": {
       "label": "vite",
-      "protocol": "http"
+      "protocol": "http",
+      "onAutoForward": "openBrowser"
     }
   },
 
